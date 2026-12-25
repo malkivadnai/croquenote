@@ -30,7 +30,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 <body>
 <header><div class="in">
 <h1>Politique de confidentialité de Croquenote</h1>
-<p>Croquenote transcrit les consultations vétérinaires et aide à rédiger le compte rendu. L'app n'a ni compte, ni publicité, ni pistage. Son éditeur ne reçoit aucune de tes consultations.</p>
+<p>Croquenote transcrit les consultations vétérinaires et aide à rédiger le compte rendu. L'app n'a ni compte, ni publicité, ni pistage. Son éditeur ne reçoit aucune de tes consultations, sauf si tu lui envoies toi-même un signalement avec « Joindre l'audio et le texte ».</p>
 <div class="two">
 <div><h3>Ce qui reste sur l'iPhone</h3><p>Les consultations, les comptes rendus, l'audio, l'empreinte de ta voix et tes clés d'accès.</p></div>
 <div><h3>Ce qui part, avec ta propre clé</h3><p>Le texte des consultations, vers Anthropic ou OpenAI. Le son, vers OpenAI, seulement si tu choisis le dictaphone ChatGPT.</p></div>
@@ -40,7 +40,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 <main class="in">
 <h2>Qui est responsable</h2>
 <p>Croquenote est éditée par Kick Label, 9 rue des Colonnes, 75002 Paris. Contact : <a href="mailto:malki@kicklabel.studio">malki@kicklabel.studio</a>.</p>
-<p>Le vétérinaire ou la clinique qui utilise l'app décide d'enregistrer une consultation. Il est responsable des informations de ses clients et doit les prévenir. L'éditeur n'y a pas accès.</p>
+<p>Le vétérinaire ou la clinique qui utilise l'app décide d'enregistrer une consultation. Il est responsable des informations de ses clients et doit les prévenir. L'éditeur n'y a pas accès, sauf à ce qui est joint à un signalement.</p>
 
 <h2>Ce que l'app enregistre</h2>
 <ul>
@@ -48,9 +48,10 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 <li><b>Le texte</b> tiré de ce son. Il peut contenir ce qui a été dit : noms, animal, santé de l'animal, coordonnées.</li>
 <li><b>Le compte rendu</b>, l'avis et le message au propriétaire préparés par l'IA, et les corrections faites à la main.</li>
 <li><b>L'heure de l'accord</b> du client, quand il est confirmé dans l'app après l'enregistrement.</li>
-<li><b>L'empreinte de la voix du vétérinaire</b>, si celui-ci le souhaite, pour savoir qui parle. C'est une suite de nombres. La phrase lue pour la créer n'est pas gardée. Pour séparer les voix, l'iPhone compare aussi celle des autres personnes, mais n'en garde pas l'empreinte.</li>
+<li><b>L'empreinte de la voix du vétérinaire</b>, si celui-ci le souhaite, pour savoir qui parle. C'est une suite de nombres. La phrase lue pour la créer n'est pas gardée. Pour séparer les voix, l'iPhone compare aussi celle des autres personnes, mais n'en garde pas l'empreinte. Les membres de l'équipe peuvent aussi enregistrer la leur, avec leur prénom et leur métier, s'ils le souhaitent.</li>
+<li>Les moments où l'écoute a été gênée : musique, bruit, plusieurs voix en même temps.</li>
 <li><b>Les réglages</b> : nom du vétérinaire, animal choisi, estimation des dépenses, clés d'accès.</li>
-<li><b>Un journal technique</b> sur le fonctionnement du micro et des envois. Il ne contient aucune parole et n'est pas envoyé.</li>
+<li><b>Un journal technique</b> sur le fonctionnement du micro et des envois. Il ne contient aucune parole. Il n'est envoyé qu'avec un signalement.</li>
 </ul>
 
 <h2>Ce qui est envoyé, et à qui</h2>
@@ -60,27 +61,32 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 <div><dt>OpenAI (ChatGPT)</dt><dd>Le texte de la consultation, si ChatGPT est choisi pour le compte rendu. Le son, si le dictaphone ChatGPT est choisi pour la transcription.</dd></div>
 <div><dt>Apple</dt><dd>Aucune consultation. L'iPhone peut télécharger chez Apple le module de reconnaissance vocale en français.</dd></div>
 </dl>
-<p>Le texte part après la consultation. Si le vétérinaire allume « Pistes en direct », éteint au départ, il part aussi pendant la consultation, plusieurs fois par minute, même si l'iPhone est verrouillé. Si le vétérinaire pose une question à l'IA, elle est envoyée avec le texte de la consultation et les derniers messages de la discussion. S'il demande un message au propriétaire, le compte rendu est envoyé à la même IA pour le rédiger. L'app n'envoie rien au propriétaire elle-même.</p>
+<p>Le texte part après la consultation. Avec le diagnostic « En direct », choisi au départ, il part aussi pendant la consultation, plusieurs fois par minute. Si le dictaphone ChatGPT est choisi, le son part aussi pendant la consultation. Pour l'éviter, il suffit de choisir « À la demande » dans les réglages. Si le vétérinaire pose une question à l'IA, elle est envoyée avec le texte de la consultation et les derniers messages de la discussion. S'il joint une photo à la discussion, elle est envoyée à la même IA. S'il demande un message au propriétaire, le compte rendu est envoyé à la même IA pour le rédiger. S'il demande une traduction, le compte rendu et l'avis de l'IA sont envoyés à la même IA. L'app n'envoie rien au propriétaire elle-même.</p>
+<p>Le nom du vétérinaire et les prénoms de l'équipe sont envoyés avec le texte ou le son, pour être bien écrits. Les détails ajoutés à la main sont envoyés à la même IA, qui les vérifie.</p>
 <p>L'empreinte de la voix n'est jamais envoyée. Les données ne sont ni vendues, ni utilisées pour la publicité.</p>
 <p>Ces services agissent selon le contrat lié au compte de l'utilisateur. Ils indiquent ne pas entraîner leurs modèles avec les données envoyées par ce moyen, sauf accord de l'utilisateur, et les effacer en principe sous 30 jours, sauf obligation légale ou lutte contre les abus. Leurs règles font foi : <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic</a>, <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI</a>.</p>
 <p>Ces entreprises sont américaines : les données peuvent être traitées hors de l'Union européenne, notamment aux États-Unis.</p>
 
+<h2>Signaler un problème</h2>
+<p>Rien ne part tout seul. Quand le vétérinaire touche « Envoyer », l'éditeur reçoit le type de problème, le message écrit, la version de l'app et le journal technique. L'audio et la transcription ne partent que s'il coche « Joindre l'audio et le texte », avec l'accord du client.</p>
+<p>Le signalement est chiffré sur l'iPhone, puis déposé dans iCloud, chez Apple. Seul l'éditeur peut l'ouvrir. Il sert à corriger et à améliorer Croquenote, y compris avec l'aide d'un outil d'IA (Claude, d'Anthropic), et à rien d'autre. Il est effacé au plus tard 90 jours après.</p>
+<p>Sans iCloud ou sans réseau, l'iPhone ouvre son menu de partage : le vétérinaire choisit alors à qui l'envoyer. Pour faire effacer un signalement plus tôt, écris au contact en haut de page, avec sa date et son heure.</p>
 <h2>L'accord du client</h2>
-<p>Le vétérinaire doit prévenir le client et obtenir son accord avant de lancer l'enregistrement. L'app ne le redemande pas : si une clé est enregistrée, le son ou le texte peut partir vers l'IA choisie dès le début. Les réglages indiquent ce qui est envoyé et à quelle entreprise. Si le client refuse, le vétérinaire ne doit pas lancer l'enregistrement. S'il change d'avis, le vétérinaire peut aussi l'archiver. Une consultation archivée est effacée 7 jours plus tard.</p>
+<p>Le vétérinaire doit prévenir le client et obtenir son accord avant de lancer l'enregistrement. L'app ne le redemande pas : si une clé est enregistrée, le son ou le texte peut partir vers l'IA choisie dès le début. Les réglages indiquent ce qui est envoyé et à quelle entreprise. Si le client refuse, le vétérinaire ne doit pas lancer l'enregistrement. S'il change d'avis, le vétérinaire peut aussi l'archiver. Une consultation archivée est effacée 30 jours plus tard.</p>
 
 <h2>Combien de temps c'est gardé</h2>
 <dl>
 <div><dt>Audio</dt><dd>Aussi longtemps que la consultation.</dd></div>
 <div><dt>Texte, compte rendu et discussion avec l'IA</dt><dd>Jusqu'à ce que le vétérinaire archive la consultation.</dd></div>
-<div><dt>Consultation archivée</dt><dd>7 jours, pendant lesquels elle peut être restaurée. Elle est ensuite effacée avec son audio, à la première ouverture de l'app.</dd></div>
+<div><dt>Consultation archivée</dt><dd>30 jours, pendant lesquels elle peut être restaurée. Elle est ensuite effacée avec son audio, à la première ouverture de l'app.</dd></div>
 <div><dt>Empreinte de la voix</dt><dd>Jusqu'à l'utilisation de « Oublier ma voix ».</dd></div>
 <div><dt>Clés d'accès</dt><dd>Jusqu'à l'utilisation de « Retirer la clé ».</dd></div>
 </dl>
 
 <h2>Comment c'est protégé</h2>
 <p>Les consultations et leur audio sont chiffrés sur l'iPhone. La clé de chiffrement, les clés d'accès et l'empreinte de la voix sont rangées dans le Trousseau de l'appareil. Les consultations ne sont pas copiées dans les sauvegardes. Les envois passent par une connexion chiffrée.</p>
-<p>Le vétérinaire peut demander Face ID à l'ouverture. C'est l'iPhone qui vérifie : l'app ne reçoit aucune donnée du visage. Pendant l'enregistrement, l'écran verrouillé montre la durée et l'état du micro. Si « Pistes en direct » est allumé, il montre aussi le diagnostic le plus probable selon l'IA : une personne proche peut le lire.</p>
-<p>Le vétérinaire peut copier un compte rendu, ou partager un compte rendu, un message ou un audio avec le menu de partage de l'iPhone. Ce qui est copié ou partagé n'est plus chiffré par l'app : cela dépend alors de l'app ou de la personne qui le reçoit. La copie préparée pour l'envoi d'un audio est effacée au prochain lancement de Croquenote.</p>
+<p>Le vétérinaire peut demander Face ID à l'ouverture. C'est l'iPhone qui vérifie : l'app ne reçoit aucune donnée du visage. Pendant l'enregistrement, l'écran verrouillé montre la durée et l'état du micro. Après, l'écran verrouillé et les widgets peuvent montrer un extrait du texte ou le nom de l'animal, sauf si Face ID est demandé à l'ouverture. Avec le diagnostic « En direct », il montre aussi le diagnostic le plus probable selon l'IA : une personne proche peut le lire.</p>
+<p>Le vétérinaire peut copier ou partager une consultation, une journée, un message ou un audio avec le menu de partage de l'iPhone. Les exports (PDF, tableau, texte) contiennent tout : compte rendu, notes, avis de l'IA, discussion avec l'IA, message au propriétaire et transcription. Ce qui est copié ou partagé n'est plus chiffré par l'app : cela dépend alors de l'app ou de la personne qui le reçoit. La copie préparée pour l'envoi d'un audio est effacée au prochain lancement de Croquenote.</p>
 
 <h2>Archiver et effacer</h2>
 <ul>
@@ -88,13 +94,13 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 <li><b>Toutes les consultations</b> : Réglages, puis « Archiver toutes les consultations ».</li>
 <li><b>La voix et les clés</b> : Réglages, « Oublier ma voix » et « Retirer la clé ». À faire avant de supprimer l'app, car l'iPhone peut garder ces éléments dans son Trousseau.</li>
 </ul>
-<p>Une consultation archivée s'efface 7 jours plus tard. Supprimer l'app efface tout de suite toutes les consultations de l'iPhone.</p>
+<p>Une consultation archivée s'efface 30 jours plus tard. Supprimer l'app efface tout de suite toutes les consultations de l'iPhone.</p>
 <p>Effacer dans l'app n'efface pas ce qui a déjà été envoyé à Anthropic ou à OpenAI : ce sont leurs délais qui s'appliquent.</p>
 
 <h2>Tes droits</h2>
 <p>Tu peux demander à consulter, corriger ou effacer tes données, limiter leur usage, t'y opposer ou retirer ton accord.</p>
 <ul>
-<li><b>Client d'un vétérinaire</b> : adresse-toi à lui. L'éditeur ne possède pas ta consultation et ne peut pas la retrouver.</li>
+<li><b>Client d'un vétérinaire</b> : adresse-toi à lui. L'éditeur ne possède pas ta consultation et ne peut pas la retrouver, sauf si elle a été jointe à un signalement.</li>
 <li><b>Vétérinaire</b> : tout se gère dans l'app. Pour une question, utilise le contact en haut de page.</li>
 </ul>
 <p>En France, tu peux aussi déposer une réclamation auprès de la <a href="https://www.cnil.fr">CNIL</a>.</p>
