@@ -72,7 +72,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 <p>Le signalement est chiffré sur l'iPhone, puis déposé dans iCloud, chez Apple. Seul l'éditeur peut l'ouvrir. Il sert à corriger et à améliorer Croquenote, y compris avec l'aide d'un outil d'IA (Claude, d'Anthropic), et à rien d'autre. Il est effacé au plus tard 90 jours après.</p>
 <p>Sans iCloud ou sans réseau, l'iPhone ouvre son menu de partage : le vétérinaire choisit alors à qui l'envoyer. Pour faire effacer un signalement plus tôt, écris au contact en haut de page, avec sa date et son heure.</p>
 <h2>Améliorer Croquenote</h2>
-<p>Éteint au départ. Si le vétérinaire l'allume, l'éditeur reçoit ses consultations, celles déjà enregistrées depuis moins de 80 jours et les suivantes. Le texte et ses corrections, le compte rendu, les pistes de l'IA, l'espèce ou la race et le mois partent sans les noms, téléphones, adresses et longs numéros reconnus. Cet effacement est automatique : un nom mal transcrit peut rester.</p>
+<p>Éteint au départ. Si le vétérinaire l'allume, l'éditeur reçoit ses consultations, celles déjà enregistrées depuis moins de 80 jours et les suivantes. Le texte et ses corrections, le compte rendu, les pistes de l'IA, l'espèce ou la race et le mois partent sans les noms, téléphones, adresses et longs numéros reconnus. Cet effacement est automatique : un nom mal transcrit peut rester. S'y ajoutent des mesures : version de l'app, durée du son, consommation et prix de l'IA, temps de traitement, coupures et codes d'erreur ; elles ne contiennent ni parole ni nom.</p>
 <p>L'audio de la consultation et les photos jointes partent aussi, tels quels : on y entend la voix des personnes présentes et les noms qu'elles disent. L'audio ne part que si le client a accepté qu'il soit envoyé pour la transcription. L'empreinte de voix du vétérinaire, la discussion avec l'IA et les consultations archivées ne partent jamais. Le vétérinaire doit prévenir ses clients de ce partage et ne pas l'allumer sans leur accord.</p>
 <p>Chaque envoi est chiffré sur l'iPhone, puis déposé dans iCloud, chez Apple. Seul l'éditeur peut l'ouvrir, pour améliorer Croquenote, y compris avec l'aide d'un outil d'IA (Claude, d'Anthropic). Il est effacé au plus tard 90 jours après. Dans les réglages, le vétérinaire peut arrêter, ou tout effacer.</p>
 <h2>L'accord du client</h2>
@@ -88,7 +88,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 </dl>
 
 <h2>Comment c'est protégé</h2>
-<p>Les consultations et leur audio sont chiffrés sur l'iPhone. La clé de chiffrement, les clés d'accès et l'empreinte de la voix sont rangées dans le Trousseau de l'appareil. Les consultations ne sont pas copiées dans les sauvegardes. Les envois passent par une connexion chiffrée.</p>
+<p>Les consultations et leur audio sont chiffrés sur l'iPhone. Pendant l'envoi du son ou du texte à l'IA, une copie attend en clair dans l'iPhone, protégée par iOS et effacée dès la réponse. La clé de chiffrement, les clés d'accès et l'empreinte de la voix sont rangées dans le Trousseau de l'appareil. Les consultations ne sont pas copiées dans les sauvegardes de l'iPhone. Si le vétérinaire allume « Sauvegarde iCloud » dans les réglages, éteinte au départ, une copie de ses consultations, archives comprises, de leur audio et de leurs photos est gardée dans son iCloud personnel, chez Apple. L'éditeur n'y a pas accès. Une consultation effacée dans l'app l'est aussi de cette copie, et « Effacer la sauvegarde » efface toute la copie. Les envois passent par une connexion chiffrée.</p>
 <p>Le vétérinaire peut demander Face ID à l'ouverture. C'est l'iPhone qui vérifie : l'app ne reçoit aucune donnée du visage. Pendant l'enregistrement, l'écran verrouillé montre la durée et l'état du micro. Après, l'écran verrouillé et les widgets peuvent montrer un extrait du texte ou le nom de l'animal, sauf si Face ID est demandé à l'ouverture. Avec le diagnostic « En direct », il montre aussi le diagnostic le plus probable selon l'IA : une personne proche peut le lire.</p>
 <p>Le vétérinaire peut copier ou partager une consultation, une journée, un message ou un audio avec le menu de partage de l'iPhone. Les exports (PDF, tableau, texte) contiennent tout : compte rendu, notes, avis de l'IA, discussion avec l'IA, message au propriétaire et transcription. Ce qui est copié ou partagé n'est plus chiffré par l'app : cela dépend alors de l'app ou de la personne qui le reçoit. La copie préparée pour l'envoi d'un audio est effacée au prochain lancement de Croquenote.</p>
 
@@ -98,7 +98,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 <li><b>Toutes les consultations</b> : Réglages, puis « Archiver toutes les consultations ».</li>
 <li><b>La voix et les clés</b> : Réglages, « Oublier ma voix » et « Retirer la clé ». À faire avant de supprimer l'app, car l'iPhone peut garder ces éléments dans son Trousseau.</li>
 </ul>
-<p>Une consultation archivée s'efface 30 jours plus tard. Supprimer l'app efface tout de suite toutes les consultations de l'iPhone.</p>
+<p>Une consultation archivée s'efface 30 jours plus tard. Supprimer l'app efface tout de suite toutes les consultations de l'iPhone, mais pas la sauvegarde iCloud si elle est allumée.</p>
 <p>Effacer dans l'app n'efface pas ce qui a déjà été envoyé à Anthropic ou à OpenAI : ce sont leurs délais qui s'appliquent.</p>
 
 <h2>Tes droits</h2>
@@ -112,6 +112,6 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 <h2>Enfants et changements</h2>
 <p>Croquenote est destinée aux professionnels vétérinaires, pas aux enfants. Si cette politique change, la nouvelle version sera affichée ici avec sa date.</p>
 </main>
-<footer><div class="in"><small>Version du 25 décembre 2026</small></div></footer>
+<footer><div class="in"><small>Version du 27 décembre 2026</small></div></footer>
 </body>
 </html>
