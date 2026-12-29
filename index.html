@@ -51,7 +51,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 <li><b>L'empreinte de la voix du vétérinaire</b>, si celui-ci le souhaite, pour savoir qui parle. C'est une suite de nombres. La phrase lue pour la créer n'est pas gardée. Pour séparer les voix, l'iPhone compare aussi celle des autres personnes, mais n'en garde pas l'empreinte. Les membres de l'équipe peuvent aussi enregistrer la leur, avec leur prénom et leur métier, s'ils le souhaitent.</li>
 <li>Les moments où l'écoute a été gênée : musique, bruit, plusieurs voix en même temps.</li>
 <li><b>Les réglages</b> : nom du vétérinaire, animal choisi, estimation des dépenses, clés d'accès.</li>
-<li><b>Un journal technique</b> sur le fonctionnement du micro et des envois. Il ne contient aucune parole. Il n'est envoyé qu'avec un signalement.</li>
+<li><b>Un journal technique</b> sur le fonctionnement du micro et des envois. Il ne contient aucune parole, mais l'heure, la raison et le prix de chaque appel à l'IA. Il n'est envoyé qu'avec un signalement.</li>
 </ul>
 
 <h2>Ce qui est envoyé, et à qui</h2>
@@ -72,8 +72,8 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 <p>Le signalement est chiffré sur l'iPhone, puis déposé dans iCloud, chez Apple. Seul l'éditeur peut l'ouvrir. Il sert à corriger et à améliorer Croquenote, y compris avec l'aide d'un outil d'IA (Claude, d'Anthropic), et à rien d'autre. Il est effacé au plus tard 90 jours après.</p>
 <p>Sans iCloud ou sans réseau, l'iPhone ouvre son menu de partage : le vétérinaire choisit alors à qui l'envoyer. Pour faire effacer un signalement plus tôt, écris au contact en haut de page, avec sa date et son heure.</p>
 <h2>Améliorer Croquenote</h2>
-<p>Éteint au départ. Si le vétérinaire l'allume, l'éditeur reçoit ses consultations, celles déjà enregistrées depuis moins de 80 jours et les suivantes. Le texte et ses corrections, le compte rendu, les pistes de l'IA, l'espèce ou la race et le mois partent sans les noms, téléphones, adresses et longs numéros reconnus. Cet effacement est automatique : un nom mal transcrit peut rester. S'y ajoutent des mesures : version de l'app, durée du son, consommation et prix de l'IA, temps de traitement, coupures et codes d'erreur ; elles ne contiennent ni parole ni nom.</p>
-<p>L'audio de la consultation et les photos jointes partent aussi, tels quels : on y entend la voix des personnes présentes et les noms qu'elles disent. L'audio ne part que si le client a accepté qu'il soit envoyé pour la transcription. L'empreinte de voix du vétérinaire, la discussion avec l'IA et les consultations archivées ne partent jamais. Le vétérinaire doit prévenir ses clients de ce partage et ne pas l'allumer sans leur accord.</p>
+<p>Éteint au départ. Si le vétérinaire l'allume, l'éditeur reçoit ses consultations en entier, celles déjà enregistrées depuis moins de 80 jours et les suivantes : le texte et ses corrections, le compte rendu, les pistes de l'IA, la discussion avec l'IA, le message au propriétaire, les dates et les heures. Rien n'est retiré : les noms, téléphones et adresses dits ou écrits partent aussi. L'éditeur reçoit également chaque demande envoyée à l'IA et sa réponse, avec sa raison et son prix, et des mesures techniques.</p>
+<p>L'audio de la consultation et les photos jointes partent aussi, tels quels : on y entend la voix des personnes présentes. L'audio ne part que si le client a accepté qu'il soit envoyé pour la transcription. L'empreinte de voix du vétérinaire, les clés d'accès et les consultations archivées ne partent jamais. Le vétérinaire doit informer ses clients de ce partage et ne pas l'allumer sans leur accord. Si le partage était allumé avec une version précédente, il continue comme avant : le texte part sans les noms, téléphones et adresses reconnus, ni l'heure, tant que le vétérinaire n'a pas accepté de tout partager.</p>
 <p>Chaque envoi est chiffré sur l'iPhone, puis déposé dans iCloud, chez Apple. Seul l'éditeur peut l'ouvrir, pour améliorer Croquenote, y compris avec l'aide d'un outil d'IA (Claude, d'Anthropic). Il est effacé au plus tard 90 jours après. Dans les réglages, le vétérinaire peut arrêter, ou tout effacer.</p>
 <h2>L'accord du client</h2>
 <p>Le vétérinaire doit prévenir le client et obtenir son accord avant de lancer l'enregistrement. L'app ne le redemande pas : si une clé est enregistrée, le son ou le texte peut partir vers l'IA choisie dès le début. Les réglages indiquent ce qui est envoyé et à quelle entreprise. Si le client refuse, le vétérinaire ne doit pas lancer l'enregistrement. S'il change d'avis, le vétérinaire peut aussi l'archiver. Une consultation archivée est effacée 30 jours plus tard.</p>
@@ -104,7 +104,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 <h2>Tes droits</h2>
 <p>Tu peux demander à consulter, corriger ou effacer tes données, limiter leur usage, t'y opposer ou retirer ton accord.</p>
 <ul>
-<li><b>Client d'un vétérinaire</b> : adresse-toi à lui. L'éditeur ne possède pas ta consultation et ne peut pas la retrouver, sauf si elle a été jointe à un signalement.</li>
+<li><b>Client d'un vétérinaire</b> : adresse-toi à lui. L'éditeur ne possède pas ta consultation et ne peut pas la retrouver, sauf si elle a été jointe à un signalement ou partagée avec « Améliorer Croquenote ».</li>
 <li><b>Vétérinaire</b> : tout se gère dans l'app. Pour une question, utilise le contact en haut de page.</li>
 </ul>
 <p>En France, tu peux aussi déposer une réclamation auprès de la <a href="https://www.cnil.fr">CNIL</a>.</p>
@@ -112,6 +112,6 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 48px}
 <h2>Enfants et changements</h2>
 <p>Croquenote est destinée aux professionnels vétérinaires, pas aux enfants. Si cette politique change, la nouvelle version sera affichée ici avec sa date.</p>
 </main>
-<footer><div class="in"><small>Version du 27 décembre 2026</small></div></footer>
+<footer><div class="in"><small>Version du 29 décembre 2026</small></div></footer>
 </body>
 </html>
